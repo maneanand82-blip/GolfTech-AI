@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GolfTech AI</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #07150f;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 22px;
+  background: #10271b;
+  color: #7df5a5;
+  font-size: 25px;
+  font-weight: bold;
+}
+.hero {
+  padding: 55px 20px;
+}
+h1 {
+  font-size: 36px;
+  color: #7df5a5;
+}
+p {
+  color: #d0d8d2;
+  line-height: 1.6;
+}
+button {
+  padding: 14px 24px;
+  background: #20c66b;
+  color: #07150f;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.card {
+  margin: 20px;
+  padding: 25px;
+  background: #142b20;
+  border-radius: 15px;
+}
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 8px;
+}
+footer {
+  padding: 25px;
+  color: #aab5ad;
+}
+</style>
+</head>
+
+<body>
+
+<header>🏌️ GolfTech AI</header>
+
+<section class="hero">
+<h1>Welcome to GolfTech AI</h1>
+<p>Improve Your Golf Swing With AI Technology</p>
+<p>Your Smart Golf Training Partner</p>
+</section>
+
+<div class="card">
+<h2>AI Swing Analysis</h2>
+<p>Upload your golf swing video.</p>
+
+<select id="angle">
+<option>Face-on</option>
+<option>Down-the-line</option>
+</select>
+
+<input type="file" id="video" accept="video/*">
+
+<button onclick="showMessage()">
+Start Swing Analysis
+</button>
+
+<p id="message"></p>
+</div>
+
+<div class="card">
+<h2>Our Mission</h2>
+<p>Making Golf Training Smarter, Easier and Better.</p>
+</div>
+
+<footer>
+GolfTech AI © 2026
+<br>
+Built for Golfers Worldwide
+</footer>
+
+<script>
+function showMessage() {
+  const video = document.getElementById("video");
+  const message = document.getElementById("message");
+
+  if (!video.files.length) {
+    message.innerText = "Please select a golf video first.";
+    return;
+  }
+
+  message.innerText =
+    "Video selected! AI analysis feature is coming soon.";
+}
+</script>
+
+</body>
+  </html>
+  
