@@ -1,2 +1,1 @@
-# GolfTech-AI
-AI Golf Swing Analysis Platform
+Anand AI Video Studio
